@@ -29,6 +29,7 @@ Approve users to enable payment option
 Accept an appointment
 
 Create / edit notes about users
+     (ex: List of notes to view about each user or are notes attached to assignments)
 
 
 
