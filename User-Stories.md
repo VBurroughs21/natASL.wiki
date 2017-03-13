@@ -2,7 +2,9 @@
 ## As a user . . . . 
 
 Login/Register
+
 Request an appointment
+
 View a calendar of available time slots
 
 
@@ -10,9 +12,13 @@ View a calendar of available time slots
 
 ## As an admin . . . 
 Create appointments
+
 Request payment
+
 Delete users
+
 Approve users to enable payment option
+
 Accept an appointment
 
 
