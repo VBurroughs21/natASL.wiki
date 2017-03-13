@@ -11,6 +11,8 @@ View contact page + "about" page
 
 View assignments and mark them as complete
 
+View pricing page
+
 Edit/view profile
 
 
