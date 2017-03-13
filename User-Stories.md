@@ -13,6 +13,9 @@ View assignments and mark them as complete
 
 
 ## As an admin . . . 
+
+Create users
+
 Create appointments
 
 Request payment
