@@ -22,6 +22,8 @@ Create users
 
 Create / accept / edit appointments
 
+List available times on calender
+
 Request payment
 
 Delete users
