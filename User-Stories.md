@@ -7,7 +7,7 @@ Request an appointment
 
 View a calendar of available time slots
 
-
+View contact page + "about" page
 
 
 ## As an admin . . . 
