@@ -11,6 +11,8 @@ View contact page + "about" page
 
 View assignments and mark them as complete
 
+Edit/view profile
+
 
 ## As an admin . . . 
 
@@ -25,6 +27,8 @@ Delete users
 Approve users to enable payment option
 
 Accept an appointment
+
+Create / edit notes about users
 
 
 
