@@ -20,7 +20,7 @@ Edit/view profile
 
 Create users
 
-Create appointments
+Create / accept appointments
 
 Request payment
 
