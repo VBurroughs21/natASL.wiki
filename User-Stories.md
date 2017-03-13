@@ -13,6 +13,8 @@ View assignments and mark them as complete
 
 View pricing page
 
+View user dashboard
+
 Edit/view profile
 
 
