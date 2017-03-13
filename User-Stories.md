@@ -9,6 +9,8 @@ View a calendar of available time slots
 
 View contact page + "about" page
 
+View assignments and mark them as complete
+
 
 ## As an admin . . . 
 Create appointments
